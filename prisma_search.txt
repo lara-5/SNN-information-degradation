@@ -1,0 +1,8 @@
+Scopus
+date: 2.7.2026
+query:
+TITLE-ABS-KEY ( ( "spiking neural network" OR "spiking neural networks" OR SNN ) AND ( "surrogate gradient" OR "gradient-based learning" OR "spike-based backpropagation" OR "backpropagation through spikes" OR "direct training" OR "directly train" OR backpropagation ) AND ( "membrane potential shift" OR "distribution of membrane shift" OR "membrane potential" OR "activity collapse" OR "silent neurons" OR "dead neurons" OR "gradient vanishing" OR "vanishing gradients" OR "gradient explosion" OR "exploding gradients" ) )
+query:
+Web of Science
+date: 2.7.2026
+https://www.webofscience.com/wos/woscc/summary/8bbe5af5-0168-4b71-b4eb-d9120cb3a27f-01bcacf057/relevance/1
