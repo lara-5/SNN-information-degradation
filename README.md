@@ -53,4 +53,4 @@ Research project investigating how spatial input encoding methods (**Poisson rat
    jupyter notebook project_krvavica.ipynb
    ```
 
-> **Note:** The notebook was originally developed in Google Colab (`MNIST_DATA_DIR = '/content/data'` and `kagglehub` for CIFAR-10). When running locally, update `MNIST_DATA_DIR` to a local folder such as `'./data'`.
+> **Note:** Datasets (MNIST and CIFAR-10) are downloaded automatically via `torchvision.datasets` into `./data` (override with the `SNN_DATA_DIR` environment variable).

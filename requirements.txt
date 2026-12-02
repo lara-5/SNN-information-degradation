@@ -1,7 +1,6 @@
 torch
 torchvision
 snntorch
-kagglehub
 numpy
 pandas
 matplotlib
